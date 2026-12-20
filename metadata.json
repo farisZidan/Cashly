@@ -1,0 +1,6 @@
+{
+  "name": "Cashly",
+  "description": "An elegant personal finance manager with expense, income, and transfer tracking, budget category analysis, assets monitoring, and visual trend charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

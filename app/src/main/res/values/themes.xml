@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Tema Utama Aplikasi.
+        Mewarisi dari DeviceDefault.NoActionBar karena kita menggunakan
+        Jetpack Compose untuk seluruh UI.
+    -->
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar" />
+</resources>

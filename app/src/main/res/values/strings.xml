@@ -1,0 +1,6 @@
+<resources>
+    <!-- Nama Aplikasi yang muncul di Launcher dan Task Manager -->
+    <string name="app_name">Cashly</string>
+
+    <!-- Tambahkan string lainnya di sini sesuai fitur -->
+</resources>
